@@ -1,0 +1,220 @@
+.main-bg{
+  background-color: #e7f0d5; 
+}
+
+.content{
+  padding: 32px 0;          
+}
+
+.photo{
+  display: block;
+  margin: 0 auto 24px;      
+
+}
+
+
+.tabs input {
+  display: none;
+}
+
+
+
+/* 按钮容器 */
+.tab-buttons {
+  display: flex;         
+  gap: 0px;               
+}
+
+.tab-buttons label {
+    font-size: 25px;   
+    flex: 1;
+    text-align: center;
+  padding: 18px 0px;
+  cursor: pointer;
+  border: 0px solid #ccc;
+  background: #e7f0d5;
+  color: #89986d;
+}
+
+
+#tab1:checked ~ .tab-buttons label[for="tab1"],
+#tab2:checked ~ .tab-buttons label[for="tab2"],
+#tab3:checked ~ .tab-buttons label[for="tab3"],
+#tab4:checked ~ .tab-buttons label[for="tab4"],
+#tab5:checked ~ .tab-buttons label[for="tab5"] {
+
+  background: #9cab84;   
+  color: white;          
+}
+
+.content {
+  display: none;
+  padding: 12px;
+}
+
+#tab1:checked ~ .tab-content .c1,
+#tab2:checked ~ .tab-content .c2,
+#tab3:checked ~ .tab-content .c3,
+#tab4:checked ~ .tab-content .c4, 
+#tab5:checked ~ .tab-content .c5 {
+  display: block;
+}
+
+.tab-content {
+  padding: 20px;
+  background: #9cab84;
+}
+
+.content {
+
+}
+
+#tab1:checked ~ .tab-content .c1,
+#tab2:checked ~ .tab-content .c2,
+#tab3:checked ~ .tab-content .c3,
+#tab4:checked ~ .tab-content .c4, 
+#tab5:checked ~ .tab-content .c5 {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+/* ---------- 动画 ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+--------------
+/* 内容区 */
+.tab-content {
+  border: 1px solid #ccc;
+  border-radius: 0 0 6px 6px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.phrase {
+font-size: 32px;
+color: #354020;
+text-align: center;
+font-weight: bold;
+margin-top: 33px;
+}
+
+.someting {
+  font-size: 22px;
+  margin: 1 1 1 1;
+  color: #47542f;
+text-align: center;
+}
+
+.list {
+  display: flex;
+  flex-direction: column; 
+  gap: 24px;
+}
+
+.item {
+  display: flex;          
+  align-items: flex-start;
+  gap: 16px;
+  margin: 4 4 0 0;
+}
+
+.rating {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.1;
+  color: #575656;
+}
+
+.item .text h3 {
+  margin: 1 1 0 0;
+  font-size:45px;
+  color: #333;
+}
+
+.desc {
+  margin: 2 0 0 0 ;
+  font-size: 21px;
+  color: #333;
+  margin-top: 10px;
+}
+
+.address {
+  font-size: 15px;
+  color: #575656;
+  margin-top: 30px;
+}
+
+.item img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;       
+  border-radius: 20px;      
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.feedback-box {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 24px;
+  background-color: #e7f0d5;
+  border-radius: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.feedback-box h2 {
+  text-align: center;
+  margin-bottom: 18px;
+  font-size: 22px;
+  color: #333;
+}
+
+.feedback-box label {
+  display: block;
+  margin-top: 14px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+.feedback-box input,
+.feedback-box textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.feedback-box input:focus,
+.feedback-box textarea:focus {
+  outline: none;
+  border-color: #666;
+}
+
+.feedback-box button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #222;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.feedback-box button:hover {
+  background-color: #444;
+}
